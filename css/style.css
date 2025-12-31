@@ -1,0 +1,272 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  /* margin-top: 40px; */
+}
+
+.contaner {
+  width: 80%;
+  margin: auto;
+}
+
+.parant {
+  padding-top: 10px;
+  padding-bottom: 10px;
+  /* border-bottom: 1px solid grey; */
+  /* box-shadow: 0 0 3px 0 gray; */
+}
+
+.box {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+
+  .icons {
+    width: 70%;
+    display: flex;
+    justify-content: space-between;
+    i {
+      font-size: 30px;
+      color: lightslategray;
+    }
+  }
+}
+
+/* Hedaer SEC */
+
+header {
+  background: #000;
+  height: 60px;
+  line-height: 2;
+  nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    h1 a {
+      text-decoration: none;
+      color: #fff;
+      transition: 0.5s;
+    }
+    a:hover {
+      color: orange;
+    }
+    ul {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      li {
+        margin-right: 12px;
+        a {
+          text-decoration: none;
+          font-size: 18px;
+          color: #ccc;
+        }
+      }
+    }
+  }
+}
+
+/* heroSec */
+
+.heroSection {
+  background: url("https://www.freetemplates.pro/demo/axit/images/banner.jpg");
+  height: 100vh;
+  background-size: cover;
+  background-repeat: no-repeat;
+  background-attachment: fixed;
+}
+.heroSection .bx {
+  padding-top: 100px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.borderTitleHeroSEC {
+  width: 30%;
+  margin: 20px 0;
+}
+.crd {
+  width: 50%;
+  color: #fff;
+}
+
+.heroSection .bx .crd a {
+  border: 2px solid white;
+  padding: 5px;
+  margin-top: 10px;
+  padding-left: 20px;
+  padding-right: 20px;
+  color: white;
+}
+h5 {
+  font-weight: 400;
+  font-family: "Raleway", sans-serif;
+  font-size: 60px;
+}
+p {
+  font-weight: 400;
+  font-family: "Raleway", sans-serif;
+  font-size: 36px;
+  line-height: 43px;
+  margin-top: 25px;
+  text-align: left;
+  box-sizing: border-box;
+}
+.hr {
+  color: whitesmoke;
+}
+.p {
+  color: ragba(255, 255, 255, 0.8);
+  margin-bottom: 20px;
+}
+.a {
+  color: #fff;
+  box-sizing: border-box;
+  background-color: transparent;
+}
+
+/*====== section port  ====*/
+.port {
+  background-color: #eee;
+  padding: 50px 0;
+  margin-top: 10px;
+  .contaner {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    .right {
+      width: 80%;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 20px;
+      .taps {
+        width: 100px;
+        margin-right: 10px;
+        .tap {
+          height: 80px;
+          line-height: 5;
+          text-align: center;
+          background-color: #222;
+          color: #fff;
+          margin-bottom: 4px;
+        }
+        .tap-1 {
+          background: orange;
+        }
+      }
+
+      .port_info {
+        width: 80%;
+        h5 {
+          font-weight: bold;
+          font-size: 20px;
+          font-family: "Helvetica Neue", Helvetica, Arial, sans-serif;
+          margin-bottom: 10px;
+        }
+        p {
+          color: gray;
+          margin-bottom: 20px;
+        }
+      }
+      .btn {
+        text-decoration: none;
+        border: 1px solid orange;
+        padding: 10px 30px;
+        border-radius: 6px;
+        background-color: orange;
+        color: #fff;
+        display: inline-block;
+        margin-top: 10px;
+      }
+    }
+
+    .lift {
+      width: 20%;
+      img {
+        width: 100%;
+      }
+    }
+  }
+}
+
+.new {
+  margin: 50px 0;
+  .can {
+    font-size: 20px;
+    line-height: 30px;
+    font-weight: 400;
+    font-family: raleway, sans-serif;
+    text-align: center;
+    text-transform: uppercase;
+    margin: auto;
+    p {
+      margin: 10px;
+      color: #ccc;
+    }
+  }
+
+  .come {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 30px;
+    margin-top: 50px;
+  }
+  div {
+    text-align: center;
+    i {
+      margin: 20px 0;
+      border: 2px solid orange;
+      color: orange;
+      height: 80px;
+      line-height: 2;
+      width: 80px;
+      border-radius: 50%;
+      font-size: 35px;
+    }
+    h3 {
+      font-size: 25px;
+      margin-bottom: 15px;
+    }
+    p {
+      color: #ccc;
+    }
+  }
+}
+
+.title_border {
+  width: 10%;
+  margin: auto;
+  margin-top: 20px;
+  border: 1px solid orange;
+}
+
+.contactUs {
+  .top {
+    text-align: center;
+    margin-bottom: 40px;
+  }
+  .tawen input {
+    display: block;
+    margin-bottom: 30px;
+  }
+}
+.frm {
+  display: flex;
+  justify-content: space-between;
+}
+
+.d-flex {
+  display: flex;
+}
+
+.bg-black text-white {
+  background-image: aqua;
+}
