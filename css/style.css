@@ -78,56 +78,107 @@ header {
   background-size: cover;
   background-repeat: no-repeat;
   background-attachment: fixed;
-}
-.heroSection .bx {
-  padding-top: 100px;
-  display: flex;
-  justify-content: space-between;
-  align-items: center;
+  .bx {
+    padding-top: 100px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+    flex-wrap: wrap;
+    .crd {
+      width: 48%;
+      color: #fff;
+      .card-from {
+        width: 350px;
+        margin: auto;
+      }
+      a {
+        border: 2px solid white;
+        padding: 20px 60px;
+        color: white;
+        font-size: 20px;
+        font-weight: 400;
+        font-family: "Raleway", sans-serif;
+        display: inline-block;
+        text-decoration: none;
+        transition: 0.5s;
+        border-radius: 10px;
+        /* background-color: transparent; */
+      }
+      a:hover {
+        background-color: #fff;
+        color: #000;
+      }
+
+      h5 {
+        font-weight: 400;
+        font-family: "Raleway", sans-serif;
+        font-size: 55px;
+        span {
+          color: orange;
+        }
+      }
+      p:first-of-type {
+        font-size: 40px !important;
+        margin-bottom: 20px;
+        margin-top: 10px;
+      }
+      p:last-of-type {
+        font-weight: 400;
+        font-family: "Raleway", sans-serif;
+        font-size: 16px;
+        margin-top: 25px;
+        text-align: left;
+        margin-bottom: 40px;
+      }
+    }
+    .card-from {
+      background-color: #fff;
+      overflow: hidden;
+      border-radius: 10px;
+
+      h5 {
+        background: #eeeeee;
+        color: #000;
+        font-weight: bold;
+        font-size: 16px;
+        padding: 20px;
+        text-align: center;
+      }
+    }
+    form {
+      padding: 20px;
+      border-radius: 10px;
+      input {
+        width: 100%;
+        padding: 20px;
+        margin-bottom: 20px;
+        border: none;
+        border-bottom: 1px solid #ccc;
+        outline: none;
+        font-size: 16px;
+        color: #000;
+        transition: 0.5s;
+      }
+    }
+    button {
+      width: 100%;
+      padding: 20px;
+      border: 1px solid #ccc;
+      outline: none;
+      font-size: 18px;
+      background-color: orange;
+      color: #fff;
+      border: none;
+      cursor: pointer;
+      transition: 0.5s;
+    }
+  }
 }
 
 .borderTitleHeroSEC {
   width: 30%;
   margin: 20px 0;
-}
-.crd {
-  width: 50%;
-  color: #fff;
-}
-
-.heroSection .bx .crd a {
-  border: 2px solid white;
-  padding: 5px;
-  margin-top: 10px;
-  padding-left: 20px;
-  padding-right: 20px;
-  color: white;
-}
-h5 {
-  font-weight: 400;
-  font-family: "Raleway", sans-serif;
-  font-size: 60px;
-}
-p {
-  font-weight: 400;
-  font-family: "Raleway", sans-serif;
-  font-size: 36px;
-  line-height: 43px;
-  margin-top: 25px;
-  text-align: left;
-  box-sizing: border-box;
-}
-.hr {
-  color: whitesmoke;
-}
-.p {
-  color: ragba(255, 255, 255, 0.8);
-  margin-bottom: 20px;
-}
-.a {
-  color: #fff;
-  box-sizing: border-box;
-  background-color: transparent;
 }
 
 /*====== section port  ====*/
@@ -269,4 +320,57 @@ p {
 
 .bg-black text-white {
   background-image: aqua;
+}
+
+.contactUs {
+  .top {
+    h3 {
+      font-size: 30px;
+      font-weight: bold;
+    }
+    p {
+      margin: 20px auto;
+    }
+  }
+
+  .frm {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    flex-wrap: wrap;
+    text-align: center;
+    gap: 10px;
+    .tawen,
+    .textarea {
+      width: 49%;
+    }
+    input {
+      width: 100%;
+      height: 50px;
+      padding: 10px;
+      border: none;
+      border-bottom: 1px solid #ccc;
+      outline: none;
+    }
+    textarea {
+      width: 100%;
+      height: 210px;
+      padding: 10px;
+      border: none;
+      border-bottom: 1px solid #ccc;
+      outline: none;
+    }
+  }
+  text-align: center;
+  margin: 30px 0;
+  .btn {
+    text-align: center;
+    margin: auto;
+    padding: 15px 30px;
+    background-color: orange;
+    color: #fff;
+    border: orange;
+    border-radius: 7px;
+    font-size: 16px;
+  }
 }
